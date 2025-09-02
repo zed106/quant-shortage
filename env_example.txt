@@ -1,0 +1,19 @@
+# 量化交易系统环境变量配置
+# 复制此文件为 .env 并填入实际的API密钥
+
+# OpenAI API密钥 (用于AI增强分析)
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Alpha Vantage API密钥 (用于股票数据)
+ALPHA_VANTAGE_API_KEY=your_alpha_vantage_api_key_here
+
+# Twitter API密钥 (可选，用于社交媒体分析)
+TWITTER_API_KEY=your_twitter_api_key_here
+TWITTER_API_SECRET=your_twitter_api_secret_here
+TWITTER_ACCESS_TOKEN=your_twitter_access_token_here
+TWITTER_ACCESS_TOKEN_SECRET=your_twitter_access_token_secret_here
+
+# 系统配置
+LOG_LEVEL=INFO
+OUTPUT_DIRECTORY=output
+MAX_CONCURRENT_ANALYSES=3

@@ -1,0 +1,29 @@
+{
+  "news_collection": {
+    "enabled": true,
+    "interval_hours": 6,
+    "max_articles_per_source": 10,
+    "min_relevance_score": 3.0
+  },
+  "shortage_analysis": {
+    "enabled": true,
+    "use_ai_enhancement": true,
+    "min_confidence_score": 5.0
+  },
+  "stock_analysis": {
+    "enabled": true,
+    "max_stocks_per_shortage": 20,
+    "min_market_cap": 100000000
+  },
+  "recommendation": {
+    "enabled": true,
+    "default_risk_tolerance": "moderate",
+    "default_investment_amount": 100000,
+    "max_recommendations": 50
+  },
+  "output": {
+    "save_json": true,
+    "save_excel": true,
+    "output_directory": "output"
+  }
+}
